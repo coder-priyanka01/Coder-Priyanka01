@@ -66,12 +66,4 @@ Check out my repositories to explore my work!
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Coder-Priyanka01&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Coder-Priyanka01&layout=compact&theme=tokyonight)
-
----
-
 ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
